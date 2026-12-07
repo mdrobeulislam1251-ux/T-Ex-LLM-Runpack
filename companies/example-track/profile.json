@@ -1,0 +1,89 @@
+{
+  "_placeholder": true,
+  "_do_not_load": "Reference seed shipped inside the runpack clone. NEVER load or edit in place — copy to <project-root>/.tex-llm/companies/example-track/ and run /onboard.",
+  "_note": "FICTIONAL EXAMPLE — this company does not exist. It shows how a brain for one outbound-engine slot is shaped. Run /onboard example-track (or onboard your own company) to complete and confirm a real brain. Fields marked DRAFT are unconfirmed.",
+  "company": {
+    "name": "Example Track Co",
+    "slug": "example-track",
+    "app_name": "Example Track Co",
+    "description": "FICTIONAL — the Track slot of the outbound engine: the pipeline's system of record — every contact's stage, verification date, sends, replies, suppression state and next action — so each handoff starts ready for the next process.",
+    "created_at": "2026-12-07"
+  },
+  "brain": {
+    "scope": {
+      "does": "DRAFT — the Track slot: pipeline system of record, suppression ledger, handoff readiness between processes",
+      "does_not": "DRAFT — no list building (List slot), no mailboxes or sending (Mailbox slot)"
+    },
+    "vision": "DRAFT — nothing falls between stages",
+    "mission": "DRAFT",
+    "emotion_tone": "DRAFT — precise, data-first, no hype",
+    "target_audience": "DRAFT — outbound teams that lose deals to untracked handoffs",
+    "voice_examples": []
+  },
+  "brand": {
+    "guidelines_file": "brand/brand.md",
+    "assets_dir": "brand/assets/",
+    "colors": {
+      "primary": "",
+      "secondary": "",
+      "extra": {}
+    },
+    "typography": {
+      "heading": "",
+      "body": ""
+    }
+  },
+  "tech": {
+    "stack": {
+      "frontend": "",
+      "backend": "Example Track Co REST API (fictional)",
+      "database": "",
+      "mobile": "",
+      "cloud": "",
+      "decided_by": ""
+    },
+    "remote_access": {
+      "method": "",
+      "host": "",
+      "notes": "Works via public API — no remote host access."
+    },
+    "multi_tenant": true,
+    "compliance_notes": "DRAFT",
+    "performance_budgets": {
+      "api_p95_ms": 300,
+      "lcp_ms": 2500
+    },
+    "monthly_cloud_budget_usd": null
+  },
+  "credentials": {
+    "_rule": "ENV VAR NAMES ONLY. Raw values live in .env (gitignored). Never store secret values in this file.",
+    "database": {
+      "provider": "",
+      "env": {
+        "host": "",
+        "port": "",
+        "name": "",
+        "user": "",
+        "password": ""
+      }
+    },
+    "n8n": {
+      "env": {
+        "url": "",
+        "api_key": ""
+      }
+    },
+    "other": {
+      "tracking_api": {
+        "env": {
+          "api_key": "TRACKING_API_KEY"
+        }
+      }
+    }
+  },
+  "logs": {
+    "decisions": "decisions.md",
+    "incidents": "incidents.md",
+    "research_dir": "research/"
+  }
+}

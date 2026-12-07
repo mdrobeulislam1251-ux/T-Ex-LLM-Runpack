@@ -51,7 +51,7 @@ Three channels. This is what makes it agentic and live rather than a static file
 |---|---|---|---|
 | **Command Deck** | monitor | "Is my company healthy, and what's happening right now?" | active brain, live activity feed, team status lanes, pending-gate count, session cost |
 | **Roster** | explore | "Who does what?" | 9 team lanes → 53 agent cards → agent detail (persona + its skills) |
-| **Brain Studio** | act | "Define or switch the company." | brain editor, `/onboard` flow, switch active, placeholder brains (consulti/trusted-leads/lead-gen-jay) |
+| **Brain Studio** | act | "Define or switch the company." | brain editor, `/onboard` flow, switch active, placeholder brains (example-list/example-mailbox/example-track) |
 | **Activity** | analyze | "What did the agents do, and why?" | chronological event stream, tool calls, hand-offs; filter by team/agent/session |
 | **Gates & Decisions** | act | "What needs my approval?" | pending gate cards (CTO schema / design / QA) with approve·deny; CTO decision log |
 | **Skills** | explore | "What can this company actually do?" | 44 skills grouped by team, search, on-need (loaded now?) indicator |

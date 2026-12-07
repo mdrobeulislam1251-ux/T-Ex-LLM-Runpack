@@ -1,0 +1,94 @@
+{
+  "_placeholder": true,
+  "_do_not_load": "Reference seed shipped inside the runpack clone. NEVER load or edit in place — copy to <project-root>/.tex-llm/companies/example-mailbox/ and run /onboard.",
+  "_note": "FICTIONAL EXAMPLE — this company does not exist. It shows how a brain for one outbound-engine slot is shaped. Run /onboard example-mailbox (or onboard your own company) to complete and confirm a real brain. Fields marked DRAFT are unconfirmed.",
+  "company": {
+    "name": "Example Mailbox Co",
+    "slug": "example-mailbox",
+    "app_name": "Example Mailbox Co",
+    "description": "FICTIONAL — the Mailbox slot of the outbound engine: sending domains, SPF/DKIM/DMARC, mailbox fleets, warmup and reputation, so mail reaches the primary inbox; plus the campaign craft around it (strategy, copy, deployment, A/B testing).",
+    "created_at": "2026-12-07"
+  },
+  "brain": {
+    "scope": {
+      "does": "DRAFT — the Mailbox slot (domains, auth, warmup, mailbox fleets, deliverability) and campaign strategy, copy, deployment, optimization",
+      "does_not": "DRAFT — no lead lists (List slot), no pipeline tracking (Track slot)"
+    },
+    "vision": "DRAFT — mail that lands, campaigns that book meetings",
+    "mission": "DRAFT",
+    "emotion_tone": "DRAFT — direct, practitioner, results-first",
+    "target_audience": "DRAFT — B2B founders and small teams that need meetings booked",
+    "voice_examples": []
+  },
+  "brand": {
+    "guidelines_file": "brand/brand.md",
+    "assets_dir": "brand/assets/",
+    "colors": {
+      "primary": "",
+      "secondary": "",
+      "extra": {}
+    },
+    "typography": {
+      "heading": "",
+      "body": ""
+    }
+  },
+  "tech": {
+    "stack": {
+      "frontend": "",
+      "backend": "",
+      "database": "SQLite lead-tracking DB (example)",
+      "mobile": "",
+      "cloud": "",
+      "decided_by": ""
+    },
+    "remote_access": {
+      "method": "",
+      "host": "",
+      "notes": ""
+    },
+    "multi_tenant": false,
+    "compliance_notes": "DRAFT",
+    "performance_budgets": {
+      "api_p95_ms": 300,
+      "lcp_ms": 2500
+    },
+    "monthly_cloud_budget_usd": null
+  },
+  "credentials": {
+    "_rule": "ENV VAR NAMES ONLY. Raw values live in .env (gitignored). Never store secret values in this file.",
+    "database": {
+      "provider": "sqlite",
+      "env": {
+        "host": "DATABASE_URL",
+        "port": "",
+        "name": "",
+        "user": "",
+        "password": "DATABASE_AUTH_TOKEN"
+      }
+    },
+    "n8n": {
+      "env": {
+        "url": "",
+        "api_key": ""
+      }
+    },
+    "other": {
+      "sending_platform": {
+        "env": {
+          "api_key": "SENDING_PLATFORM_API_KEY"
+        }
+      },
+      "mailbox_provider": {
+        "env": {
+          "api_key": "MAILBOX_PROVIDER_API_KEY"
+        }
+      }
+    }
+  },
+  "logs": {
+    "decisions": "decisions.md",
+    "incidents": "incidents.md",
+    "research_dir": "research/"
+  }
+}

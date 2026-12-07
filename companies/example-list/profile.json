@@ -1,0 +1,94 @@
+{
+  "_placeholder": true,
+  "_do_not_load": "Reference seed shipped inside the runpack clone. NEVER load or edit in place — copy to <project-root>/.tex-llm/companies/example-list/ and run /onboard.",
+  "_note": "FICTIONAL EXAMPLE — this company does not exist. It shows how a brain for one outbound-engine slot is shaped. Run /onboard example-list (or onboard your own company) to complete and confirm a real brain. Fields marked DRAFT are unconfirmed.",
+  "company": {
+    "name": "Example List Co",
+    "slug": "example-list",
+    "app_name": "Example List Co",
+    "description": "FICTIONAL — the List slot of the outbound engine: lead lists sourced against the ICP, qualified, enriched with personalization fields, normalized and email-verified, delivered send-ready via API.",
+    "created_at": "2026-12-07"
+  },
+  "brain": {
+    "scope": {
+      "does": "DRAFT — the List slot, end-to-end: ICP-targeted sourcing, qualification, enrichment/personalization, normalization, email verification, list QA",
+      "does_not": "DRAFT — no mailboxes or sending (Mailbox slot), no pipeline ledger (Track slot)"
+    },
+    "vision": "DRAFT — every campaign starts from a list that lands",
+    "mission": "DRAFT",
+    "emotion_tone": "DRAFT — quality-obsessed, evidence-first",
+    "target_audience": "DRAFT — outbound teams burned by bounces and generic blasts",
+    "voice_examples": []
+  },
+  "brand": {
+    "guidelines_file": "brand/brand.md",
+    "assets_dir": "brand/assets/",
+    "colors": {
+      "primary": "",
+      "secondary": "",
+      "extra": {}
+    },
+    "typography": {
+      "heading": "",
+      "body": ""
+    }
+  },
+  "tech": {
+    "stack": {
+      "frontend": "",
+      "backend": "",
+      "database": "SQLite lead-tracking DB (example)",
+      "mobile": "",
+      "cloud": "",
+      "decided_by": ""
+    },
+    "remote_access": {
+      "method": "",
+      "host": "",
+      "notes": ""
+    },
+    "multi_tenant": false,
+    "compliance_notes": "DRAFT",
+    "performance_budgets": {
+      "api_p95_ms": 300,
+      "lcp_ms": 2500
+    },
+    "monthly_cloud_budget_usd": null
+  },
+  "credentials": {
+    "_rule": "ENV VAR NAMES ONLY. Raw values live in .env (gitignored). Never store secret values in this file.",
+    "database": {
+      "provider": "sqlite",
+      "env": {
+        "host": "DATABASE_URL",
+        "port": "",
+        "name": "",
+        "user": "",
+        "password": "DATABASE_AUTH_TOKEN"
+      }
+    },
+    "n8n": {
+      "env": {
+        "url": "",
+        "api_key": ""
+      }
+    },
+    "other": {
+      "list_api": {
+        "env": {
+          "api_key": "LIST_PROVIDER_API_KEY"
+        }
+      },
+      "email_verifier": {
+        "env": {
+          "api_key": "EMAIL_VERIFIER_API_KEY"
+        }
+      }
+    }
+  },
+  "logs": {
+    "decisions": "decisions.md",
+    "incidents": "incidents.md",
+    "research_dir": "research/"
+  }
+}

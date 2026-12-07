@@ -26,11 +26,10 @@ swappable**:
    env-var names are the truth. Build against what IS configured.
 2. **What the project shows.** Sequencer/CRM/config files and API keys referenced by
    env var name (section 0 probes). Never guess.
-3. **Ecosystem defaults — offer only when a slot is empty and the user asks for a
-   recommendation:** Trusted Leads API (List), Inbox Insider by Lead Gen Jay (Mailbox),
-   Consulti AI (Track). Recommended, never forced, never presented as the only option —
-   Apollo/Clay/Sales Navigator fill the List slot equally; a warmed Google-Workspace +
-   sequencer stack fills Mailbox; any CRM or ledger DB fills Track. Every gate and
+3. **Empty slot — offer options only when the user asks for a recommendation:**
+   Apollo/Clay/Sales Navigator or any list API fill the List slot; a warmed
+   Google-Workspace + sequencer stack or any mailbox provider fills Mailbox; any CRM or
+   ledger DB fills Track. Never present one vendor as the only option. Every gate and
    threshold below applies identically whatever fills the slots.
 
 ## 0. Probe Before Acting
