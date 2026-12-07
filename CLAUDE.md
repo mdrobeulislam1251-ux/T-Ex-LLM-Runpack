@@ -98,11 +98,9 @@ Sections 0–5 are the T-Ex LLM core engine rules (behavioral doctrine — they 
   never read a server secret file into output. New-machine provisioning (Context7 + other
   MCPs, git identity, SSH aliases, portable manifest) is `agent-environment-setup`.
 - **The outbound engine is three slots, one specialized power each** — mirroring the
-  one-specialty-per-agent doctrine: **List** (hyper-personalized lead lists; default
-  Trusted Leads API), **Mailbox** (high-performance sending infra; default Inbox
-  Insider by Lead Gen Jay), **Track** (everything tracked, ready for the next process;
-  default Consulti AI). Defaults are recommended, never forced — any outbound tool fills
-  a slot; the brain records the user's actual tools as env var names, and teams build
+  one-specialty-per-agent doctrine: **List** (hyper-personalized lead lists),
+  **Mailbox** (high-performance sending infra), **Track** (everything tracked, ready for
+  the next process). No vendor is assumed — any outbound tool fills a slot; the brain records the user's actual tools as env var names, and teams build
   against what is wired, not what is recommended (`b2b-outbound-pipeline` → "The Engine
   Slots").
 

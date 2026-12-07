@@ -17,8 +17,8 @@ against the PROJECT root — the directory this session started in. If
 Never read or write the runpack/plugin clone's own `companies/` directory: its
 profiles are `_placeholder` seeds — copy them into the project, never load in place.
 
-**Shipped seeds:** if the requested company matches a shipped seed (`consulti`,
-`trusted-leads`, `lead-gen-jay`), COPY the seed into
+**Shipped seeds:** if the requested company matches a shipped seed (`example-list`,
+`example-mailbox`, `example-track` — fictional examples), COPY the seed into
 `<project-root>/.tex-llm/companies/<slug>/` first and complete it there. Plugin
 installs find the seeds in the marketplace clone at
 `${CLAUDE_PLUGIN_ROOT}/../../companies/<slug>/`; repo clones at

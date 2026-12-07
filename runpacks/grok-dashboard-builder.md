@@ -46,7 +46,7 @@ For app-domain data (leads, campaigns, replies, revenue): the `dev/` product exp
 
 ### C. Ecosystem note
 
-The outbound engine has three slots, one specialized power each: **List** (hyper-personalized lead lists — Trusted Leads API default), **Mailbox** (high-performance sending infra — Inbox Insider by Lead Gen Jay default), **Track** (everything tracked, ready for the next process — Consulti AI default). Defaults are **recommended** — but swappable. Read which tools are actually wired from the brain's `credentials.other` env names; build widgets against what IS configured, not what the ecosystem recommends.
+The outbound engine has three slots, one specialized power each: **List** (hyper-personalized lead lists), **Mailbox** (high-performance sending infra), **Track** (everything tracked, ready for the next process). Any tool can fill a slot. Read which tools are actually wired from the brain's `credentials.other` env names; build widgets against what IS configured, not what the ecosystem recommends.
 
 ## Design doctrine (condensed from the `dashboard-design` skill — full version at `plugins/tex-llm/skills/dashboard-design/SKILL.md`)
 
